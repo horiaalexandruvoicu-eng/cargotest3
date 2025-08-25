@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International Removals - Your Global Moving Partner</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Prevent horizontal scrolling */
+        }
+        /* Custom scroll behavior for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+        .hero-background {
+            background-image: url('https://placehold.co/1920x800/2563eb/ffffff?text=Global%20Logistics');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+        }
+        #map {
+            height: 400px; /* Standard height for the map */
+            width: 100%;
+            border-radius: 0.75rem; /* rounded-xl from Tailwind */
+            margin-top: 1.5rem; /* mt-6 from Tailwind */
+            margin-bottom: 1.5rem; /* mb-6 from Tailwind */
+        }
+        /* Style for number input arrows */
+        input[type="number"]::-webkit-outer-spin-button,
+        input[type="number"]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full z-50">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-bold text-blue-700 rounded-md p-2">ASAP <span class="text-gray-800">Removals International</span></a>
+
+            <!-- Mobile Navigation Toggle -->
+            <button id="nav-toggle" class="md:hidden text-gray-800 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+
+            <!-- Navigation Links -->
+            <div id="nav-menu" class="hidden md:flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 items-center">
+                <a href="#home" class="text-gray-700 hover:text-blue-700 font-medium px-3 py-2 rounded-md transition-colors duration-200">Home</a>
+                <a href="#services" class="text-gray-700 hover:text-blue-700 font-medium px-3 py-2 rounded-md transition-colors duration-200">Services</a>
+                <a href="#about" class="text-gray-700 hover:text-blue-700 font-medium px-3 py-2 rounded-md transition-colors duration-200">About Us</a>
+                <a href="#testimonials" class="text-gray-700 hover:text-blue-700 font-medium px-3 py-2 rounded-md transition-colors duration-200">Testimonials</a>
+                <a href="#volume-calculator" class="text-gray-700 hover:text-blue-700 font-medium px-3 py-2 rounded-md transition-colors duration-200">Volume Calculator</a>
+                <a href="#contact" class="text-gray-700 hover:text-blue-700 font-medium px-3 py-2 rounded-md transition-colors duration-200">Contact</a>
+                <a href="#quote-form" class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors duration-200 shadow-lg mt-4 md:mt-0">Get a Free Quote</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-background relative h-screen flex items-center justify-center text-center">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative z-10 px-4 max-w-4xl">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">Your Seamless <span class="text-blue-400">International Move</span> Starts Here</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-10">Expert residential and business removals and storage services worldwide. Let us handle the logistics, so you can focus on your new beginning.</p>
+                <a href="#quote-form" class="bg-blue-600 text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-blue-700 transition-transform transform hover:scale-105 duration-300 shadow-xl">Get Your Free Quote</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Our Comprehensive Removal Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-blue-100 transform hover:-translate-y-2">
+                        <div class="text-blue-600 mb-4 text-5xl">📦</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Residential Removals</h3>
+                        <p class="text-gray-700">Moving your home, whether locally or internationally, is made easy with our dedicated team. We handle everything from packing to secure transport.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-blue-100 transform hover:-translate-y-2">
+                        <div class="text-blue-600 mb-4 text-5xl">🏢</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Business Relocations</h3>
+                        <p class="text-gray-700">Minimize downtime and ensure a smooth transition for your business. Our corporate relocation services are tailored to your company's needs.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-blue-100 transform hover:-translate-y-2">
+                        <div class="text-blue-600 mb-4 text-5xl">🔒</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Secure Storage Solutions</h3>
+                        <p class="text-gray-700">Need temporary or long-term storage? Our secure facilities offer peace of mind for your belongings during your move.</p>
+                    </div>
+                    <!-- Service Card 4 -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-blue-100 transform hover:-translate-y-2">
+                        <div class="text-blue-600 mb-4 text-5xl">📝</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Packing Services & Materials</h3>
+                        <p class="text-gray-700">Professional packing to ensure your items are safe. We also provide high-quality packing materials for those who prefer DIY.</p>
+                    </div>
+                    <!-- Service Card 5 -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-blue-100 transform hover:-translate-y-2">
+                        <div class="text-blue-600 mb-4 text-5xl">✈️</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">International Shipping & Logistics</h3>
+                        <p class="text-gray-700">From air freight to sea containers, we offer versatile shipping solutions to get your possessions to their destination efficiently.</p>
+                    </div>
+                    <!-- Service Card 6 -->
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-blue-100 transform hover:-translate-y-2">
+                        <div class="text-blue-600 mb-4 text-5xl">🏛️</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-4">Customs Documentation & Guidance</h3>
+                        <p class="text-gray-700">Navigating international customs can be complex. We provide expert guidance and handle all necessary documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us / Why Choose Us Section -->
+        <section id="about" class="py-16 md:py-24 bg-blue-700 text-white">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-4xl font-bold text-center mb-12">Why Choose International Removals?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                    <div class="text-lg leading-relaxed">
+                        <p class="mb-6">At International Removals, we understand that moving is more than just logistics – it's about new beginnings. With decades of experience, we've built a reputation for providing reliable, efficient, and stress-free relocation services.</p>
+                        <p>We pride ourselves on our client-centered ethos, partnering only with highly vetted and trained international removal companies across the globe. This ensures that every move, whether a small flat or a large corporate building, is handled with the utmost care and professionalism.</p>
+                    </div>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-300 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Decades of removals experience</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-300 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Network of approved, highly-trained partners</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-300 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Full public liability and goods in transit insurance</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-300 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Local, national, and international removal expertise</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-blue-300 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>Customer-centred ethos and 5-star service</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volume Calculator Section -->
+        <section id="volume-calculator" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Estimate Your Moving Volume</h2>
+                <div class="bg-white p-8 rounded-xl shadow-2xl space-y-6 border border-blue-200">
+                    <p class="text-gray-700 text-lg mb-6 text-center">Use our calculator to get an estimated volume of your belongings. Select the quantity for common items below:</p>
+
+                    <div id="items-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                        <!-- Items will be dynamically loaded here by JavaScript -->
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-gray-200 flex flex-col sm:flex-row justify-between items-center">
+                        <div class="text-2xl font-bold text-gray-900 mb-4 sm:mb-0">
+                            Total Estimated Volume: <span id="total-volume" class="text-blue-700">0.00 m³</span>
+                        </div>
+                        <button id="clear-calculator" class="bg-red-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-red-600 transition-colors duration-200 shadow-lg">Clear All</button>
+                    </div>
+                    <button id="get-packing-tips" class="w-full bg-purple-600 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-purple-700 transition-transform transform hover:scale-105 duration-300 shadow-xl mt-6">✨ Get Packing Tips</button>
+                    <div id="packing-tips-output" class="mt-4 p-4 bg-purple-50 rounded-lg text-purple-800 hidden"></div>
+                    <div id="volume-calculator-message" class="hidden mt-4 p-4 text-center rounded-lg text-lg"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Request Form Section -->
+        <section id="quote-form" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 max-w-3xl">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Get a Free, No-Obligation Quote</h2>
+                <form id="removal-quote-form" class="bg-white p-8 rounded-xl shadow-2xl space-y-6 border border-blue-200">
+                    <div>
+                        <label for="name" class="block text-gray-800 text-lg font-medium mb-2">Full Name</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-gray-800 text-lg font-medium mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-gray-800 text-lg font-medium mb-2">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="current-address" class="block text-gray-800 text-lg font-medium mb-2">Current Address (Country, City, Postcode)</label>
+                            <input type="text" id="current-address" name="current-address" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                        </div>
+                        <div>
+                            <label for="destination-address" class="block text-gray-800 text-lg font-medium mb-2">Destination Address (Country, City, Postcode)</label>
+                            <input type="text" id="destination-address" name="destination-address" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                        </div>
+                    </div>
+                    <button type="button" id="get-customs-guidance" class="w-full bg-teal-600 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-teal-700 transition-transform transform hover:scale-105 duration-300 shadow-xl mt-6">✨ Get Customs Guidance</button>
+                    <div id="customs-guidance-output" class="mt-4 p-4 bg-teal-50 rounded-lg text-teal-800 hidden"></div>
+                    <div>
+                        <label for="move-date" class="block text-gray-800 text-lg font-medium mb-2">Preferred Move Date</label>
+                        <input type="date" id="move-date" name="move-date" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                    </div>
+                    <div>
+                        <label for="move-type" class="block text-gray-800 text-lg font-medium mb-2">Type of Move</label>
+                        <select id="move-type" name="move-type" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                            <option value="">Select Type</option>
+                            <option value="residential">Residential</option>
+                            <option value="business">Business</option>
+                            <option value="part-load">Part Load / Few Items</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="volume" class="block text-gray-800 text-lg font-medium mb-2">Estimated Volume / Property Size</label>
+                        <select id="volume" name="volume" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg">
+                            <option value="">Select Volume</option>
+                            <option value="calculated-volume">Calculated Volume (from calculator)</option>
+                            <option value="small-flat">Small Flat (Studio/1 Bed)</option>
+                            <option value="2-3-bedroom">2-3 Bedroom House</option>
+                            <option value="4-plus-bedroom">4+ Bedroom House/Mansion</option>
+                            <option value="small-office">Small Office</option>
+                            <option value="large-office">Large Office/Corporate Building</option>
+                            <option value="few-items">Just a few items</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="details" class="block text-gray-800 text-lg font-medium mb-2">Additional Details (e.g., fragile items, special requirements)</label>
+                        <textarea id="details" name="details" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-lg"></textarea>
+                    </div>
+
+                    <!-- Google Map and Distance Display -->
+                    <div id="map-container" class="mt-6 mb-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Calculated Route & Distance:</h3>
+                        <div id="map" class="bg-gray-200 flex items-center justify-center text-gray-600">Loading map...</div>
+                        <div id="distance-info" class="mt-4 p-4 bg-blue-50 rounded-lg text-blue-800 font-medium text-center hidden"></div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-blue-600 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-blue-700 transition-transform transform hover:scale-105 duration-300 shadow-xl">Submit Quote Request</button>
+                    <!-- Message Box for Form Submission -->
+                    <div id="form-message" class="hidden mt-4 p-4 text-center rounded-lg text-lg"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-4 max-w-5xl">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">What Our Clients Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-5 rounded-xl shadow-md border-t-4 border-blue-500 hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
+                        <p class="text-base text-gray-700 italic mb-3">"Absolutely fantastic service! Our move from London to Sydney was seamless. The team handled everything with professionalism and care. Highly recommend!"</p>
+                        <div class="font-semibold text-gray-900 text-sm">- Sarah J., Sydney</div>
+                        <div class="text-yellow-500 text-base mt-2">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-5 rounded-xl shadow-md border-t-4 border-blue-500 hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
+                        <p class="text-base text-gray-700 italic mb-3">"Moving our office was a huge task, but International Removals made it incredibly easy. Efficient, reliable, and great communication throughout."</p>
+                        <div class="font-semibold text-gray-900 text-sm">- Mark T., Business Owner</div>
+                        <div class="text-yellow-500 text-base mt-2">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white p-5 rounded-xl shadow-md border-t-4 border-blue-500 hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
+                        <p class="text-base text-gray-700 italic mb-3">"I used their storage services for a few months and was very impressed. Secure, accessible, and reasonably priced. My items were in perfect condition."</p>
+                        <div class="font-semibold text-gray-900 text-sm">- Emily R., Manchester</div>
+                        <div class="text-yellow-500 text-base mt-2">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-blue-800 text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold mb-8">Get in Touch</h2>
+                <p class="text-lg mb-4">Have questions or need immediate assistance? We're here to help!</p>
+                <p class="text-2xl font-bold mb-2">📞 <a href="tel:03302236712" class="hover:underline">0330 223 6712</a></p>
+                <p class="text-2xl font-bold">📧 <a href="mailto:info@international-removal.co.uk" class="hover:underline">info@international-removal.co.uk</a></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">ASAP Removals International</h4>
+                <p class="text-gray-400 text-sm">Your trusted partner for reliable, efficient, and affordable international relocations. Moving homes and businesses globally.</p>
+            </div>
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#home" class="hover:text-blue-500 transition-colors duration-200">Home</a></li>
+                    <li><a href="#services" class="hover:text-blue-500 transition-colors duration-200">Services</a></li>
+                    <li><a href="#about" class="hover:text-blue-500 transition-colors duration-200">About Us</a></li>
+                    <li><a href="#quote-form" class="hover:text-blue-500 transition-colors duration-200">Get a Quote</a></li>
+                    <li><a href="#contact" class="hover:text-blue-500 transition-colors duration-200">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">Contact Info</h4>
+                <p>Email: <a href="mailto:info@international-removal.co.uk" class="hover:text-blue-500">info@international-removal.co.uk</a></p>
+                <p>Phone: <a href="tel:03302236712" class="hover:text-blue-500">0330 223 6712</a></p>
+                <p class="mt-4 text-gray-400 text-sm">60 Hall Lane, London, England, E4 8EU</p>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2025 ASAP Removals International. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Google Maps variables
+        let map;
+        let directionsService;
+        let directionsRenderer;
+        let mapLoaded = false; // Flag to track if map API is loaded
+
+        // Gemini API configuration
+        const GEMINI_API_KEY = ""; // Canvas will inject this. DO NOT hardcode or modify.
+        const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent";
+
+        // --- Google Maps Initialization ---
+        function initMap() {
+            mapLoaded = true; // Set flag when map API is successfully loaded
+            // Default map center (e.g., London)
+            map = new google.maps.Map(document.getElementById('map'), {
+                zoom: 7,
+                center: { lat: 51.5074, lng: -0.1278 }
+            });
+            directionsService = new google.maps.DirectionsService();
+            directionsRenderer = new google.maps.DirectionsRenderer();
+            directionsRenderer.setMap(map);
+            console.log("Google Map services initialized successfully.");
+            document.getElementById('map').textContent = ''; // Clear "Loading map..."
+        }
+
+        // --- Utility Functions ---
+
+        // Function for exponential backoff retry logic for API calls
+        async function fetchWithRetry(url, options, retries = 3, delay = 1000) {
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (response.ok) {
+                        return response;
+                    }
+                    if (response.status === 429 && i < retries - 1) { // Too Many Requests
+                        await new Promise(res => setTimeout(res, delay * Math.pow(2, i)));
+                        continue;
+                    }
+                    console.error(`API Error: ${response.status} - ${response.statusText}`);
+                    return response; // Return error response for further handling
+                } catch (error) {
+                    if (i < retries - 1) {
+                        await new Promise(res => setTimeout(res, delay * Math.pow(2, i)));
+                    } else {
+                        console.error('Fetch failed after multiple retries:', error);
+                        throw error;
+                    }
+                }
+            }
+            throw new Error('Max retries reached without success.');
+        }
+
+        // --- UI Interaction Logic ---
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu after clicking a link
+                if (document.getElementById('nav-menu').classList.contains('flex')) {
+                    document.getElementById('nav-menu').classList.remove('flex');
+                    document.getElementById('nav-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Toggle mobile navigation menu
+        document.getElementById('nav-toggle').addEventListener('click', function() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('hidden');
+            navMenu.classList.toggle('flex');
+            navMenu.classList.toggle('flex-col');
+            navMenu.classList.toggle('md:flex-row');
+            navMenu.classList.toggle('space-y-4');
+            navMenu.classList.toggle('md:space-y-0');
+            navMenu.classList.toggle('md:space-x-8');
+            navMenu.classList.toggle('items-center');
+            navMenu.classList.toggle('md:items-center');
+            navMenu.classList.toggle('absolute');
+            navMenu.classList.toggle('md:relative');
+            navMenu.classList.toggle('top-full');
+            navMenu.classList.toggle('left-0');
+            navMenu.classList.toggle('w-full');
+            navMenu.classList.toggle('bg-white');
+            navMenu.classList.toggle('md:bg-transparent');
+            navMenu.classList.toggle('shadow-lg');
+            navMenu.classList.toggle('md:shadow-none');
+            navMenu.classList.toggle('py-4');
+            navMenu.classList.toggle('md:py-0');
+        });
+
+        // --- Google Maps Route Calculation ---
+        async function calculateAndDisplayRoute(origin, destination) {
+            const distanceInfo = document.getElementById('distance-info');
+            distanceInfo.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700');
+            distanceInfo.textContent = 'Calculating route...';
+            distanceInfo.classList.add('bg-blue-100', 'text-blue-700');
+
+            if (!mapLoaded) {
+                distanceInfo.textContent = 'Map services are not loaded. Please ensure your Google Maps API key is correct and try again.';
+                distanceInfo.classList.remove('bg-blue-100', 'text-blue-700');
+                distanceInfo.classList.add('bg-red-100', 'text-red-700');
+                return;
+            }
+
+            try {
+                const response = await directionsService.route({
+                    origin: origin,
+                    destination: destination,
+                    travelMode: google.maps.TravelMode.DRIVING
+                });
+
+                directionsRenderer.setDirections(response);
+                const route = response.routes[0];
+                if (route && route.legs.length > 0) {
+                    const distance = route.legs[0].distance.text;
+                    const duration = route.legs[0].duration.text;
+                    distanceInfo.textContent = `Distance: ${distance} | Estimated Travel Time: ${duration}`;
+                    distanceInfo.classList.remove('bg-blue-100', 'text-blue-700');
+                    distanceInfo.classList.add('bg-green-100', 'text-green-700');
+                    distanceInfo.classList.remove('hidden');
+                } else {
+                    distanceInfo.textContent = 'No route found between the specified addresses.';
+                    distanceInfo.classList.remove('bg-blue-100', 'text-blue-700');
+                    distanceInfo.classList.add('bg-red-100', 'text-red-700');
+                    distanceInfo.classList.remove('hidden');
+                }
+            } catch (e) {
+                console.error('Directions request failed due to ' + e);
+                distanceInfo.textContent = 'Could not find a route. Please check the addresses.';
+                distanceInfo.classList.remove('bg-blue-100', 'text-blue-700');
+                distanceInfo.classList.add('bg-red-100', 'text-red-700');
+                distanceInfo.classList.remove('hidden');
+            }
+        }
+
+        // --- Quote Request Form Submission ---
+        document.getElementById('removal-quote-form').addEventListener('submit', async function(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const formMessage = document.getElementById('form-message');
+            const currentAddress = document.getElementById('current-address').value;
+            const destinationAddress = document.getElementById('destination-address').value;
+
+            // Clear previous messages
+            formMessage.classList.add('hidden');
+            document.getElementById('distance-info').classList.add('hidden');
+            directionsRenderer.setDirections({ routes: [] }); // Clear previous route
+
+            if (currentAddress && destinationAddress) {
+                if (mapLoaded) {
+                    await calculateAndDisplayRoute(currentAddress, destinationAddress);
+                } else {
+                    document.getElementById('distance-info').classList.remove('hidden');
+                    document.getElementById('distance-info').classList.add('bg-red-100', 'text-red-700');
+                    document.getElementById('distance-info').textContent = 'Map services are not loaded. Please ensure your Google Maps API key is correct and try again.';
+                    return;
+                }
+            } else {
+                document.getElementById('distance-info').classList.remove('hidden');
+                document.getElementById('distance-info').classList.add('bg-red-100', 'text-red-700');
+                document.getElementById('distance-info').textContent = 'Please enter both current and destination addresses to calculate the route.';
+                return;
+            }
+
+            formMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700');
+            formMessage.textContent = 'Submitting your request...';
+            formMessage.classList.add('bg-blue-100', 'text-blue-700');
+
+            // Simulate API call or form processing for the quote
+            setTimeout(() => {
+                const formData = new FormData(event.target);
+                const data = Object.fromEntries(formData.entries());
+                
+                const calculatedVolumeElement = document.getElementById('total-volume');
+                if (calculatedVolumeElement) {
+                    const volumeText = calculatedVolumeElement.textContent;
+                    const volumeValue = parseFloat(volumeText.replace(' m³', ''));
+                    if (!isNaN(volumeValue) && volumeValue > 0) {
+                        data['calculated-volume'] = volumeValue + ' m³';
+                        const volumeSelect = document.getElementById('volume');
+                        const calculatedOption = volumeSelect.querySelector('option[value="calculated-volume"]');
+                        if (calculatedOption) {
+                            calculatedOption.textContent = `Calculated Volume (${volumeValue.toFixed(2)} m³)`;
+                            volumeSelect.value = 'calculated-volume';
+                        }
+                    }
+                }
+
+                console.log('Form Submitted:', data);
+
+                formMessage.textContent = 'Thank you for your inquiry! We will contact you shortly.';
+                formMessage.classList.remove('bg-blue-100', 'text-blue-700');
+                formMessage.classList.add('bg-green-100', 'text-green-700');
+                event.target.reset();
+                directionsRenderer.setDirections({ routes: [] });
+                document.getElementById('distance-info').classList.add('hidden');
+                clearVolumeCalculator();
+
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                }, 5000);
+            }, 2000);
+        });
+
+        // --- Volume Calculator Logic ---
+        const movingItems = [
+            { name: "Small Box", volume: 0.05 },
+            { name: "Medium Box", volume: 0.1 },
+            { name: "Large Box", volume: 0.2 },
+            { name: "Armchair", volume: 0.8 },
+            { name: "Sofa (2-seater)", volume: 1.5 },
+            { name: "Sofa (3-seater)", volume: 2.0 },
+            { name: "Dining Chair", volume: 0.3 },
+            { name: "Dining Table (4-seater)", volume: 1.0 },
+            { name: "Dining Table (6-seater)", volume: 1.5 },
+            { name: "Double Bed", volume: 2.5 },
+            { name: "Wardrobe (double)", volume: 1.8 },
+            { name: "Chest of Drawers", volume: 0.7 },
+            { name: "Washing Machine", volume: 0.5 },
+            { name: "Dishwasher", volume: 0.4 },
+            { name: "Microwave", volume: 0.1 },
+            { name: "Refrigerator (small)", volume: 0.8 },
+            { name: "Refrigerator (large)", volume: 1.5 },
+            { name: "TV (medium)", volume: 0.2 },
+            { name: "Desk", volume: 0.7 },
+            { name: "Office Chair", volume: 0.4 },
+            { name: "Bookshelf (small)", volume: 0.5 },
+            { name: "Bookshelf (large)", volume: 1.2 },
+            { name: "Bicycle", volume: 0.3 },
+            { name: "Mirror (large)", volume: 0.2 },
+            { name: "Piano (upright)", volume: 1.5 },
+            { name: "King Size Bed", volume: 3.0 }
+        ];
+
+        const itemsListContainer = document.getElementById('items-list');
+        const totalVolumeDisplay = document.getElementById('total-volume');
+        const clearCalculatorButton = document.getElementById('clear-calculator');
+        const volumeCalculatorMessage = document.getElementById('volume-calculator-message');
+        const packingTipsButton = document.getElementById('get-packing-tips');
+        const packingTipsOutput = document.getElementById('packing-tips-output');
+
+        function renderVolumeItems() {
+            itemsListContainer.innerHTML = '';
+            movingItems.forEach((item, index) => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center justify-between';
+                itemDiv.innerHTML = `
+                    <span class="font-medium text-gray-800">${item.name} <span class="text-sm text-gray-500">(${item.volume} m³)</span></span>
+                    <input type="number" data-volume="${item.volume}" value="0" min="0" class="volume-input w-20 px-3 py-2 border border-gray-300 rounded-md text-center text-gray-700 focus:ring-blue-500 focus:border-blue-500">
+                `;
+                itemsListContainer.appendChild(itemDiv);
+            });
+
+            document.querySelectorAll('.volume-input').forEach(input => {
+                input.addEventListener('change', calculateTotalVolume);
+                input.addEventListener('input', calculateTotalVolume);
+            });
+        }
+
+        function calculateTotalVolume() {
+            let total = 0;
+            document.querySelectorAll('.volume-input').forEach(input => {
+                const quantity = parseInt(input.value) || 0;
+                const itemVolume = parseFloat(input.dataset.volume);
+                total += quantity * itemVolume;
+            });
+            totalVolumeDisplay.textContent = `${total.toFixed(2)} m³`;
+            
+            const volumeSelect = document.getElementById('volume');
+            const calculatedOption = volumeSelect.querySelector('option[value="calculated-volume"]');
+            if (calculatedOption) {
+                if (total > 0) {
+                    calculatedOption.textContent = `Calculated Volume (${total.toFixed(2)} m³)`;
+                    calculatedOption.value = 'calculated-volume';
+                } else {
+                    calculatedOption.textContent = `Calculated Volume (from calculator)`;
+                    calculatedOption.value = 'calculated-volume';
+                }
+            }
+        }
+
+        function clearVolumeCalculator() {
+            document.querySelectorAll('.volume-input').forEach(input => {
+                input.value = "0";
+            });
+            calculateTotalVolume();
+            volumeCalculatorMessage.classList.add('hidden');
+            packingTipsOutput.classList.add('hidden'); // Clear packing tips
+        }
+
+        clearCalculatorButton.addEventListener('click', function() {
+            clearVolumeCalculator();
+            volumeCalculatorMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700');
+            volumeCalculatorMessage.textContent = 'Calculator cleared!';
+            volumeCalculatorMessage.classList.add('bg-blue-100', 'text-blue-700');
+            setTimeout(() => {
+                volumeCalculatorMessage.classList.add('hidden');
+            }, 3000);
+        });
+
+        // --- Gemini API: Packing Tips ---
+        packingTipsButton.addEventListener('click', async () => {
+            packingTipsOutput.classList.remove('hidden', 'bg-red-100', 'text-red-700');
+            packingTipsOutput.classList.add('bg-purple-50', 'text-purple-800');
+            packingTipsOutput.innerHTML = 'Loading packing tips...';
+
+            const selectedItems = [];
+            document.querySelectorAll('.volume-input').forEach(input => {
+                const quantity = parseInt(input.value) || 0;
+                if (quantity > 0) {
+                    const itemName = input.previousElementSibling.textContent.split('(')[0].trim();
+                    selectedItems.push(`${quantity}x ${itemName}`);
+                }
+            });
+
+            if (selectedItems.length === 0) {
+                packingTipsOutput.innerHTML = 'Please select some items first to get packing tips.';
+                packingTipsOutput.classList.remove('bg-purple-50', 'text-purple-800');
+                packingTipsOutput.classList.add('bg-red-100', 'text-red-700');
+                return;
+            }
+
+            const prompt = `Provide concise packing tips for moving the following items internationally: ${selectedItems.join(', ')}. Focus on general best practices and specific advice for any unique items if applicable. Format as a bulleted list.`;
+
+            let chatHistory = [];
+            chatHistory.push({ role: "user", parts: [{ text: prompt }] });
+            const payload = { contents: chatHistory };
+            const apiKey = GEMINI_API_KEY; // Use the injected API key
+            const apiUrl = `${GEMINI_API_URL}?key=${apiKey}`;
+
+            try {
+                const response = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+
+                if (result.candidates && result.candidates.length > 0 &&
+                    result.candidates[0].content && result.candidates[0].content.parts &&
+                    result.candidates[0].content.parts.length > 0) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    packingTipsOutput.innerHTML = `<strong>Packing Tips:</strong><br>${text.replace(/\*/g, '')}`; // Basic markdown to HTML conversion (remove asterisks)
+                    packingTipsOutput.classList.remove('hidden');
+                } else {
+                    packingTipsOutput.innerHTML = 'Failed to get packing tips. Please try again.';
+                    packingTipsOutput.classList.remove('bg-purple-50', 'text-purple-800');
+                    packingTipsOutput.classList.add('bg-red-100', 'text-red-700');
+                }
+            } catch (error) {
+                console.error("Error fetching packing tips:", error);
+                packingTipsOutput.innerHTML = 'Error getting packing tips. Please check your network or try again later.';
+                packingTipsOutput.classList.remove('bg-purple-50', 'text-purple-800');
+                packingTipsOutput.classList.add('bg-red-100', 'text-red-700');
+            }
+        });
+
+        // --- Gemini API: Customs Guidance ---
+        const customsGuidanceButton = document.getElementById('get-customs-guidance');
+        const customsGuidanceOutput = document.getElementById('customs-guidance-output');
+
+        customsGuidanceButton.addEventListener('click', async () => {
+            customsGuidanceOutput.classList.remove('hidden', 'bg-red-100', 'text-red-700');
+            customsGuidanceOutput.classList.add('bg-teal-50', 'text-teal-800');
+            customsGuidanceOutput.innerHTML = 'Loading customs guidance...';
+
+            const currentAddress = document.getElementById('current-address').value;
+            const destinationAddress = document.getElementById('destination-address').value;
+
+            if (!currentAddress || !destinationAddress) {
+                customsGuidanceOutput.innerHTML = 'Please enter both current and destination addresses to get customs guidance.';
+                customsGuidanceOutput.classList.remove('bg-teal-50', 'text-teal-800');
+                customsGuidanceOutput.classList.add('bg-red-100', 'text-red-700');
+                return;
+            }
+
+            // Simple extraction of country names (assumes last part of address is country)
+            const originCountry = currentAddress.split(',').pop().trim();
+            const destCountry = destinationAddress.split(',').pop().trim();
+
+            if (!originCountry || !destCountry) {
+                customsGuidanceOutput.innerHTML = 'Could not extract country names from addresses. Please ensure they include country information.';
+                customsGuidanceOutput.classList.remove('bg-teal-50', 'text-teal-800');
+                customsGuidanceOutput.classList.add('bg-red-100', 'text-red-700');
+                return;
+            }
+
+            const prompt = `Provide general customs guidance for moving personal belongings internationally from ${originCountry} to ${destCountry}. Include common considerations for prohibited items, necessary declarations, and any general tips. Keep it concise. Format as a bulleted list.`;
+
+            let chatHistory = [];
+            chatHistory.push({ role: "user", parts: [{ text: prompt }] });
+            const payload = { contents: chatHistory };
+            const apiKey = GEMINI_API_KEY; // Use the injected API key
+            const apiUrl = `${GEMINI_API_URL}?key=${apiKey}`;
+
+            try {
+                const response = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+
+                if (result.candidates && result.candidates.length > 0 &&
+                    result.candidates[0].content && result.candidates[0].content.parts &&
+                    result.candidates[0].content.parts.length > 0) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    customsGuidanceOutput.innerHTML = `<strong>Customs Guidance (${originCountry} to ${destCountry}):</strong><br>${text.replace(/\*/g, '')}`; // Basic markdown to HTML conversion
+                    customsGuidanceOutput.classList.remove('hidden');
+                } else {
+                    customsGuidanceOutput.innerHTML = 'Failed to get customs guidance. Please try again.';
+                    customsGuidanceOutput.classList.remove('bg-teal-50', 'text-teal-800');
+                    customsGuidanceOutput.classList.add('bg-red-100', 'text-red-700');
+                }
+            } catch (error) {
+                console.error("Error fetching customs guidance:", error);
+                customsGuidanceOutput.innerHTML = 'Error getting customs guidance. Please check your network or try again later.';
+                customsGuidanceOutput.classList.remove('bg-teal-50', 'text-teal-800');
+                customsGuidanceOutput.classList.add('bg-red-100', 'text-red-700');
+            }
+        });
+
+
+        // Initialize the calculator on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderVolumeItems();
+            calculateTotalVolume(); // Initial calculation
+        });
+
+
+    </script>
+    <!-- Google Maps JavaScript API (must be loaded after initMap is defined) -->
+    <!-- IMPORTANT: Replace 'YOUR_GOOGLE_MAPS_API_KEY_HERE' with your actual Google Maps API key -->
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY_HERE&callback=initMap"></script>
+</body>
+</html>
